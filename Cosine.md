@@ -4,6 +4,7 @@ cos(x,form="rad")
 
 options for form:
 "rad","deg","grad"
+
 How It Works?
 
 Taylor Series to 35 Terms.
