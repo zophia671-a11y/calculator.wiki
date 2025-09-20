@@ -5,11 +5,15 @@ cos(x,form="rad")
 options for form:
 "rad","deg","grad"
 How It Works?
-Taylor Series
+
 Taylor Series to 35 Terms.
+
 Accuracy?
+
 TBA
+
 Code:
+
 def cos(x,form="rad"):
     aConvert(x,form,"rad")
     while x < -1*pi or x> pi:
